@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Timetable — Student Academic Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a class="brand" href="index.html">Student Academic Portal</a>
+      <button class="menu-toggle" onclick="toggleMenu()">☰ Menu</button>
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a class="active" href="timetable.html">Timetable</a>
+        <a href="courses.html">Courses</a>
+        <a href="weekly.html">Weekly Schedule</a>
+        <a href="objectives.html">Objectives & Outcomes</a>
+        <a href="notices.html">Notices</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <a class="back-link" href="index.html">← Back to Home</a>
+    <h2>Weekly Class Timetable</h2>
+    <div class="meta-pills">
+      <span class="meta-pill">B.Tech First Semester (2026–30)</span>
+      <span class="meta-pill">Section X</span>
+      <span class="meta-pill">WEF 10/08/26</span>
+      <span class="meta-pill">Main Room: CIVIL CR22</span>
+    </div>
+
+    <div class="meta-pills" style="margin-top: 0;">
+      <span class="badge badge-theory">Theory Session</span>
+      <span class="badge badge-practical">Practical Session</span>
+    </div>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Day / Time</th>
+            <th>8:00–8:55</th>
+            <th>8:55–9:50</th>
+            <th>10:10–11:05</th>
+            <th>11:05–12:00</th>
+            <th>12:00–12:55</th>
+            <th>12:55–1:45</th>
+            <th>2:15–3:05</th>
+            <th>3:05–4:00</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="day-col">MON</td>
+            <td colspan="2">
+              <strong>PCS151</strong> — Param Lab
+              <span class="venue">Param Lab</span>
+              <span class="duration">(2 Hours)</span>
+              <span class="badge badge-practical">Practical</span>
+            </td>
+            <td><strong>PDCC-A101</strong><span class="venue">CIVIL CR22</span><span class="badge badge-theory">Theory</span></td>
+            <td><strong>TEE101</strong><span class="venue">CIVIL CR22</span><span class="badge badge-theory">Theory</span></td>
+            <td><strong>TPH101</strong><span class="venue">CIVIL CR22</span><span class="badge badge-theory">Theory</span></td>
+            <td colspan="3"><strong>LIBRARY</strong><span class="venue">Central Library</span><span class="duration">(Afternoon)</span></td>
+          </tr>
+          <tr>
+            <td class="day-col">TUE</td>
+            <td colspan="2">
+              <strong>PCS151</strong> — Param Lab
+              <span class="venue">Param Lab</span>
+              <span class="duration">(2 Hours)</span>
+              <span class="badge badge-practical">Practical</span>
+            </td>
+            <td><strong>TMA101</strong><span class="venue">CIVIL CR22</span><span class="badge badge-theory">Theory</span></td>
+            <td colspan="2"><strong>HSMC101</strong><span class="venue">CIVIL CR22</span><span class="duration">(2 Hours)</span><span class="badge badge-theory">Theory</span></td>
+            <td colspan="3"><strong>MOOCS COURSES</strong><span class="venue">Self-Study</span><span class="duration">(Afternoon)</span></td>
+          </tr>
+          <tr>
+            <td class="day-col">WED</td>
+            <td colspan="2">
+              <strong>PPH151</strong> — Physics Lab
+              <span class="venue">Physics Lab</span>
+              <span class="duration">(2 Hours)</span>
+              <span class="badge badge-practical">Practical</span>
+            </td>
+            <td><strong>TCS101</strong><span class="venue">CIVIL CR22</span><span class="badge badge-theory">Theory</span></td>
+            <td><strong>TMA101</strong><span class="venue">CIVIL CR22</span><span class="badge badge-theory">Theory</span></td>
+            <td><strong>THF101(O)</strong><span class="venue">CIVIL CR22</span><span class="badge badge-theory">Theory</span></td>
+            <td colspan="3"><strong>CLUB ACTIVITIES</strong><span class="venue">Campus Clubs</span><span class="duration">(Afternoon)</span></td>
+          </tr>
+          <tr>
+            <td class="day-col">THU</td>
+            <td colspan="2">
+              <strong>PEE151</strong> — BEE Lab
+              <span class="venue">BEE Lab</span>
+              <span class="duration">(2 Hours)</span>
+              <span class="badge badge-practical">Practical</span>
+            </td>
+            <td><strong>TPH101</strong><span class="venue">CIVIL CR22</span><span class="badge badge-theory">Theory</span></td>
+            <td><strong>TEE101</strong><span class="venue">CIVIL CR22</span><span class="badge badge-theory">Theory</span></td>
+            <td><strong>THF101(O)</strong><span class="venue">CIVIL CR22</span><span class="badge badge-theory">Theory</span></td>
+            <td colspan="3"><strong>SWAYAM NPTEL</strong><span class="venue">Online Portal</span><span class="duration">(Afternoon)</span></td>
+          </tr>
+          <tr>
+            <td class="day-col">FRI</td>
+            <td><strong>TMA101</strong><span class="venue">B.TECH CR16</span><span class="badge badge-theory">Theory</span></td>
+            <td><strong>TCS101</strong><span class="venue">B.TECH CR16</span><span class="badge badge-theory">Theory</span></td>
+            <td><strong>TPH101</strong><span class="venue">CIVIL CR22</span><span class="badge badge-theory">Theory</span></td>
+            <td><em>BREAK</em></td>
+            <td colspan="4">
+              <strong>PME151</strong> — Workshop & Manufacturing Practices
+              <span class="venue">Workshop</span>
+              <span class="badge badge-practical">Practical</span>
+            </td>
+          </tr>
+          <tr>
+            <td class="day-col">SAT</td>
+            <td><strong>TCS101</strong><span class="venue">B.TECH CR16</span><span class="badge badge-theory">Theory</span></td>
+            <td><strong>PDCC-A101</strong><span class="venue">B.TECH CR16</span><span class="badge badge-theory">Theory</span></td>
+            <td><strong>TMA101</strong><span class="venue">CIVIL CR22</span><span class="badge badge-theory">Theory</span></td>
+            <td><em>BREAK</em></td>
+            <td colspan="4"><strong>Self-Study / Practical Revision</strong><span class="duration">(Afternoon)</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Timetable Query Form</h3>
+      <p style="color: var(--muted); font-size: 0.9rem; margin-bottom: 1rem;">Have a question about a class slot or venue? Send a query below.</p>
+      <form id="queryForm" onsubmit="return validateQueryForm(event)" novalidate>
+        <div class="form-group">
+          <label for="studentName">Full Name</label>
+          <input type="text" id="studentName" placeholder="Enter your name" />
+          <div class="error-msg" id="nameError">Please enter your full name.</div>
+        </div>
+        <div class="form-group">
+          <label for="studentEmail">Email Address</label>
+          <input type="email" id="studentEmail" placeholder="name@example.com" />
+          <div class="error-msg" id="emailError">Please enter a valid email address.</div>
+        </div>
+        <div class="form-group">
+          <label for="queryTopic">Subject / Day</label>
+          <select id="queryTopic">
+            <option value="">-- Select a topic --</option>
+            <option value="Class Timing">Class Timing</option>
+            <option value="Room / Venue">Room / Venue</option>
+            <option value="Lab Session">Lab Session</option>
+            <option value="Other">Other</option>
+          </select>
+          <div class="error-msg" id="topicError">Please select a topic.</div>
+        </div>
+        <div class="form-group">
+          <label for="queryMessage">Message</label>
+          <textarea id="queryMessage" rows="3" placeholder="Write your timetable question..."></textarea>
+          <div class="error-msg" id="messageError">Please enter at least 10 characters.</div>
+        </div>
+        <button type="submit" class="btn-primary">Submit Query</button>
+        <div class="success-msg" id="formSuccess">Your timetable query has been submitted successfully.</div>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    Department of Computer Science and Engineering &nbsp;|&nbsp; Academic Year 2026–27
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

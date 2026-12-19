@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses — Student Academic Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a class="brand" href="index.html">Student Academic Portal</a>
+      <button class="menu-toggle" onclick="toggleMenu()">☰ Menu</button>
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="timetable.html">Timetable</a>
+        <a class="active" href="courses.html">Courses</a>
+        <a href="weekly.html">Weekly Schedule</a>
+        <a href="objectives.html">Objectives & Outcomes</a>
+        <a href="notices.html">Notices</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <a class="back-link" href="index.html">← Back to Home</a>
+    <h2>Courses & Faculty Directory</h2>
+
+    <div class="controls">
+      <input type="text" id="courseSearch" placeholder="Search by course name or code..." oninput="filterCourses()" />
+      <button class="filter-btn active" onclick="setCourseFilter('All', this)">All</button>
+      <button class="filter-btn" onclick="setCourseFilter('Theory', this)">Theory</button>
+      <button class="filter-btn" onclick="setCourseFilter('Practical', this)">Practical</button>
+    </div>
+
+    <div class="detail-panel" id="courseDetail">
+      <h3 id="detailTitle">Select a course below to view details</h3>
+      <p id="detailDesc" style="margin-top: 0.4rem;">Click any course card to see its code, type, faculty instructor, and overview.</p>
+    </div>
+
+    <div class="grid" id="courseList"></div>
+
+    <h2 style="margin-top: 2rem;">Faculty / Instructor Directory</h2>
+    <div class="grid" id="facultyList"></div>
+  </main>
+
+  <footer>
+    Department of Computer Science and Engineering &nbsp;|&nbsp; Academic Year 2026–27
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Timetable & Course Information</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a class="brand" href="index.html">Student Academic Portal</a>
+      <button class="menu-toggle" onclick="toggleMenu()">☰ Menu</button>
+      <nav id="mainNav">
+        <a class="active" href="index.html">Home</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="courses.html">Courses</a>
+        <a href="weekly.html">Weekly Schedule</a>
+        <a href="objectives.html">Objectives & Outcomes</a>
+        <a href="notices.html">Notices</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Student Timetable & Course Information</h1>
+      <p>Your B.Tech First Semester schedule, courses, and notices.</p>
+    </div>
+
+    <div class="live-box">
+      <strong>Current & Upcoming Activity:</strong>
+      <p id="liveActivity">Loading today's schedule...</p>
+    </div>
+
+    <div class="grid">
+      <a class="card card-link" href="timetable.html">
+        <h3>Timetable</h3>
+        <p>View Monday–Saturday class slots, labs, and venues, or send a timetable query.</p>
+      </a>
+      <a class="card card-link" href="courses.html">
+        <h3>Courses</h3>
+        <p>Search courses, inspect detailed descriptions, and view faculty members.</p>
+      </a>
+      <a class="card card-link" href="weekly.html">
+        <h3>Weekly Schedule</h3>
+        <p>Understand theory vs. practical sessions and how weekly classes are structured.</p>
+      </a>
+      <a class="card card-link" href="objectives.html">
+        <h3>Objectives & Outcomes</h3>
+        <p>Read the learning objectives and expected outcomes for each subject.</p>
+      </a>
+      <a class="card card-link" href="notices.html">
+        <h3>Notices</h3>
+        <p>Check exam dates, winter holidays, semester start date, and assignment dates.</p>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    Department of Computer Science and Engineering &nbsp;|&nbsp; Academic Year 2026–27
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

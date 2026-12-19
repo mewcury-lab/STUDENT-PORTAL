@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weekly Schedule — Student Academic Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a class="brand" href="index.html">Student Academic Portal</a>
+      <button class="menu-toggle" onclick="toggleMenu()">☰ Menu</button>
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="courses.html">Courses</a>
+        <a class="active" href="weekly.html">Weekly Schedule</a>
+        <a href="objectives.html">Objectives & Outcomes</a>
+        <a href="notices.html">Notices</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <a class="back-link" href="index.html">← Back to Home</a>
+    <h2>Weekly Class Schedule Explanation</h2>
+    <div class="card" style="margin-bottom: 1rem;">
+      <p>The weekly timetable runs from <strong>Monday to Saturday</strong> with morning sessions starting at <strong>8:00 AM</strong> and afternoon activities running until <strong>4:00 PM</strong>.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <span class="badge badge-theory">Theory Sessions</span>
+        <h3 style="margin-top: 0.5rem;">Lecture Courses</h3>
+        <p>Core classroom lectures covering <strong>PDCC-A101</strong>, <strong>TPH101</strong>, <strong>TMA101</strong>, <strong>TEE101</strong>, <strong>TCS101</strong>, <strong>THF101</strong>, and <strong>HSMC101</strong>. Held primarily in <strong>CIVIL CR22</strong> (and <strong>B.TECH CR16</strong> on Fri/Sat mornings).</p>
+      </div>
+      <div class="card">
+        <span class="badge badge-practical">Practical Sessions</span>
+        <h3 style="margin-top: 0.5rem;">Laboratory & Workshop</h3>
+        <p>Hands-on 2-hour morning labs and workshop sessions: <strong>PCS151 (Param Lab)</strong>, <strong>PPH151 (Physics Lab)</strong>, <strong>PEE151 (BEE Lab)</strong>, and <strong>PME151 (Workshop)</strong>.</p>
+      </div>
+      <div class="card">
+        <h3>Afternoon Slots</h3>
+        <p>Dedicated time for <strong>Library</strong> (Mon), <strong>MOOCS Courses</strong> (Tue), <strong>Club Activities</strong> (Wed), and <strong>SWAYAM NPTEL</strong> (Thu).</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Department of Computer Science and Engineering &nbsp;|&nbsp; Academic Year 2026–27
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
